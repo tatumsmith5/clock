@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  /* light pink + light orange polka-dot background */
+  background-color: #fff9f7;
+  background-image:
+    radial-gradient(circle, rgba(255, 193, 227, 0.75) 18%, transparent 19%),
+    radial-gradient(circle, rgba(255, 224, 178, 0.75) 18%, transparent 19%);
+  background-size: 60px 60px;
+  background-position: 0 0, 30px 30px;
+  color: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+main {
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-weight: 600;
+  font-size: 2rem;
+  color: #c2185b; /* dark pink */
+  font-family: "ABC Diatype", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+#clock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clock-face {
+  position: relative;
+  width: min(70vmin, 340px);
+  height: min(70vmin, 340px);
+  border-radius: 50%;
+  background: #ffffff;
+  border: 6px dotted #ffc1e3; /* light pink */
+  box-shadow: 0 0 0 4px #ffe0b2 inset; /* light orange inner ring */
+  box-sizing: border-box;
+}
+
+.hand {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform-origin: 50% 100%;
+  transform: rotate(90deg);
+  border-radius: 999px;
+}
+
+.hand-hour {
+  width: 8px;
+  height: 25%;
+  background: #ffc1e3; /* light pink */
+}
+
+.hand-minute {
+  width: 5px;
+  height: 35%;
+  background: #ffe0b2; /* light orange */
+}
+
+.hand-second {
+  width: 3px;
+  height: 40%;
+  background: #ffc1e3; /* light pink */
+}
+
+.center-cap {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid #333333;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
